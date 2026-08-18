@@ -3,6 +3,9 @@
 CollabDocs is a Django REST Framework backend for collaborative document
 management.
 
+Video link for API demo:
+https://www.loom.com/share/8561db581766422194614f911619896f
+
 ## Technologies
 
 - Python
